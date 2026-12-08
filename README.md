@@ -1,4 +1,4 @@
-# Hi 👋, I'm Luquinhas
+# Hi 👋, I'm Lucas
 
 🐧 **Úsuario (não doido) de Linux e Python**
 🇧🇷 Brazil
