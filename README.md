@@ -30,9 +30,10 @@
 ```python
 class Lucas:
     location   = "Brasil 🇧🇷"
-    os         = "Linux"
+    os         = "Fedora Linux (KDE Plasma)"
     main_stack = ["Python", "JavaScript", "HTML", "CSS"]
-    learning   = ["C++", "Lua", "Java"]
+    learning   = ["C++", "Lua", "Java", "Godot"]
+    tools      = ["Obsidian", "Notion", "Claude Code"]
     focus      = "Fundamentos sólidos antes de frameworks"
 
     def current_project(self):
@@ -54,15 +55,19 @@ class Lucas:
 
 **Uso no dia a dia**
 <br/>
-<img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" />
+<img src="./assets/stack-daily.svg" alt="Python, JavaScript, HTML, CSS" />
 
 **Em estudo**
 <br/>
-<img src="https://skillicons.dev/icons?i=cpp,lua,java&theme=dark" />
+<img src="./assets/stack-study.svg" alt="C++, Lua, Java, Godot" />
 
-**Ambiente e ferramentas**
+**Ambiente**
 <br/>
-<img src="https://skillicons.dev/icons?i=linux,bash,git,github&theme=dark" />
+<img src="./assets/stack-env.svg" alt="Linux, Fedora, KDE Plasma, Bash, Git, GitHub" />
+
+**Produtividade e IA**
+<br/>
+<img src="./assets/stack-tools.svg" alt="Obsidian, Notion, Claude, Markdown" />
 
 </div>
 
