@@ -87,7 +87,7 @@ class Lucas:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lGabrielDevx&theme=tokyo-night&hide_border=true&area=true&bg_color=1A1B27&color=A9B1D6&line=70A5FD&point=BF91F3" width="100%" />
+<img src="https://ghchart.rshah.org/70A5FD/lGabrielDevx" width="100%" alt="Gráfico de contribuições" />
 
 </div>
 
@@ -97,7 +97,7 @@ class Lucas:
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=lGabrielDevx&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" width="100%" />
+<img src="https://github-profile-trophy-kappa.vercel.app/?username=lGabrielDevx&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" width="100%" />
 
 </div>
 
