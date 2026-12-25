@@ -6,7 +6,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:1A1B27,100:70A5FD&text=Lucas&fontSize=64&fontColor=A9B1D6&fontAlignY=38&desc=Desenvolvedor%20Linux%20e%20Python&descSize=18&descAlignY=58" width="100%" />
+<img src="./assets/banner.svg" width="100%" alt="Andrade" />
+
+<a href="https://github.com/lGabrielDevx?tab=repositories"><img src="https://img.shields.io/github/stars/lGabrielDevx?affiliations=OWNER&style=for-the-badge&label=Stars&color=1A1B27&logo=github&logoColor=70A5FD" /></a>
+<a href="https://github.com/lGabrielDevx?tab=followers"><img src="https://img.shields.io/github/followers/lGabrielDevx?style=for-the-badge&label=Followers&color=1A1B27&logo=github&logoColor=70A5FD" /></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=70A5FD&center=true&vCenter=true&width=560&lines=%24+whoami+%E2%86%92+lucas;Python+%C2%B7+automa%C3%A7%C3%A3o+%C2%B7+IA;Linux+como+ambiente+de+trabalho+e+estudo;Construindo+a+Jeremiras%2C+minha+assistente+de+IA" alt="Typing SVG" />
 
