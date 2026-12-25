@@ -1,71 +1,117 @@
-# Hi 👋, I'm Lucas
+<!-- ═══════════════════════════════════════════════════════════════
+     Paleta única do perfil (Tokyo Night)
+     fundo  #1A1B27 · destaque #70A5FD · secundária #BF91F3 · texto #A9B1D6
+     Todos os cards, badges e gráficos usam essas mesmas cores.
+     ═══════════════════════════════════════════════════════════════ -->
 
-🐧 **Úsuario (não doido) de Linux e Python**
-🇧🇷 Brazil
+<div align="center">
 
-Sou o que talvez chamem de **programador em construção e ótimo em dizer "Mas na minha máquina funciona**"
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:1A1B27,100:70A5FD&text=Lucas&fontSize=64&fontColor=A9B1D6&fontAlignY=38&desc=Desenvolvedor%20em%20forma%C3%A7%C3%A3o%20%C2%B7%20Linux%20%26%20Python&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=70A5FD&center=true&vCenter=true&width=560&lines=%24+whoami+%E2%86%92+lucas;Python+%C2%B7+automa%C3%A7%C3%A3o+%C2%B7+IA;Linux+como+ambiente+de+trabalho+e+estudo;Construindo+a+Jeremiras%2C+minha+assistente+de+IA" alt="Typing SVG" />
 
-## 🌐 Onde me achar?
+<br/>
 
-<p align="left">
+<a href="https://github.com/lGabrielDevx"><img src="https://img.shields.io/badge/GitHub-lGabrielDevx-1A1B27?style=for-the-badge&logo=github&logoColor=70A5FD" /></a>
+<a href="https://www.instagram.com/landrade_9/"><img src="https://img.shields.io/badge/Instagram-landrade__9-1A1B27?style=for-the-badge&logo=instagram&logoColor=70A5FD" /></a>
+<a href="https://www.tiktok.com/@marselo8528"><img src="https://img.shields.io/badge/TikTok-luquinhas-1A1B27?style=for-the-badge&logo=tiktok&logoColor=70A5FD" /></a>
+<a href="https://discord.com/users/1291109254991843351"><img src="https://img.shields.io/badge/Discord-Andrade-1A1B27?style=for-the-badge&logo=discord&logoColor=70A5FD" /></a>
+<img src="https://komarev.com/ghpvc/?username=lGabrielDevx&label=Visitas&color=70A5FD&style=for-the-badge" />
 
-  <a href="https://github.com/lGabrielDevx">
-    <img src="https://img.shields.io/badge/GitHub-GabrielDevx-181717?style=for-the-badge&logo=github" />
-  </a>
-
-  <a href="https://www.instagram.com/landrade_9/">
-    <img src="https://img.shields.io/badge/Instagram-@landrade_9-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-
-<a href="https://www.tiktok.com/@marselo8528?is_from_webapp=1&sender_device=pc">
-  <img src="https://img.shields.io/badge/TikTok-luquinhas-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
-</a>
-
-<a href="https://discord.com/users/1291109254991843351">
-  <img src="https://img.shields.io/badge/Discord-Andrade-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-</a>
-</p>
-
----
-## 💭 My Philosophy
-
-> _Linux é vida! 🐧
-> e Talvez o que falte pra ser um bom programador seja só um bom cafezinho. ☕"_
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## ⌘ Sobre mim
 
-### 💻 O que eu uso no dia a dia
+```python
+class Lucas:
+    location   = "Brasil 🇧🇷"
+    os         = "Linux"
+    main_stack = ["Python", "JavaScript", "HTML", "CSS"]
+    learning   = ["C++", "Lua", "Java"]
+    focus      = "Fundamentos sólidos antes de frameworks"
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+    def current_project(self):
+        return "Jeremiras — assistente de IA pessoal"
+```
 
-### 🧪 Estudando (sofrendo com carinho)
-
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-### 🐧 Sistema
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+- 🎯 Estudante de programação com foco em **Python** e desenvolvimento para a web.
+- 🐧 Uso **Linux** como ambiente principal: terminal, scripts e automação fazem parte da rotina.
+- 🤖 Desenvolvo a **Jeremiras**, uma assistente de IA pessoal, explorando integração de modelos de linguagem e automação de tarefas.
+- 📚 Estudando **C++, Lua e Java** para entender o que acontece abaixo das abstrações: memória, tipos e desempenho.
+- 🎮 Interesse em **jogos** como objeto de estudo: lógica, sistemas e design.
+- 🎸 Fora do código: guitarra.
 
 ---
-## 🧠 O que eu faço
 
--   🎭 Finjo que programo (mentira, eu programo mesmo... quando eu quero)
--   🎸 Guitarra: torturando as cordas e a paciência dos vizinhos
--   🐧 Linux, porque Linux é vida
--   🤖 Desenvolver, ou melhor, supervisionar a **Jeremiras**, minha IA, que faz o trabalho pesado
--   😴 Dormir (nível profissional)
--   🎮 Jogar (pesquisa de campo, claro)
--   🍔 Comer (nível avançado, com especialização)
--   📚 Estudar, às vezes, quando a vontade aparece
+## ⌘ Tech Stack
+
+<div align="center">
+
+**Uso no dia a dia**
+<br/>
+<img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" />
+
+**Em estudo**
+<br/>
+<img src="https://skillicons.dev/icons?i=cpp,lua,java&theme=dark" />
+
+**Ambiente e ferramentas**
+<br/>
+<img src="https://skillicons.dev/icons?i=linux,bash,git,github&theme=dark" />
+
+</div>
+
 ---
 
-**Enfim, ainda assim falta muito pra eu conseguir hackear a CODECON 🥺**
+## ⌘ GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lGabrielDevx&theme=tokyonight" width="100%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lGabrielDevx&theme=tokyonight" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lGabrielDevx&theme=tokyonight" width="49%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lGabrielDevx&theme=tokyonight" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=lGabrielDevx&theme=tokyonight&utcOffset=-3" width="49%" />
+
+<img src="https://streak-stats.demolab.com?user=lGabrielDevx&theme=tokyonight&hide_border=true&background=1A1B27&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&locale=pt_BR" width="98%" />
+
+</div>
+
+---
+
+## ⌘ Commit Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=lGabrielDevx&theme=tokyo-night&hide_border=true&area=true&bg_color=1A1B27&color=A9B1D6&line=70A5FD&point=BF91F3" width="100%" />
+
+</div>
+
+---
+
+## ⌘ GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=lGabrielDevx&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" width="100%" />
+
+</div>
+
+---
+
+## ⌘ Filosofia
+
+<div align="center">
+
+> *"Talk is cheap. Show me the code."*
+> — Linus Torvalds
+
+Aprender com consistência, entender os fundamentos e deixar o código falar por si.
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:70A5FD,100:1A1B27&section=footer" width="100%" />
