@@ -73,6 +73,45 @@ class Lucas:
 
 ---
 
+## ⌘ Projetos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 Domingo's
+Assistente de IA pessoal que roda no terminal. Conversa em streaming com o Claude Code e usa um vault do Obsidian como memória de longo prazo, lendo e registrando o contexto entre as sessões.
+
+- Interface em **Textual** com um orbe animado em caracteres, que reage quando o assistente pensa, ouve e fala
+- Voz **local**: entrada com faster-whisper e saída com Piper, sem enviar áudio para fora
+- Medidor de uso do limite do Claude e controle de tokens (troca de modelo e conversa nova automática)
+- Toda gravação na memória pede confirmação
+
+<img src="https://img.shields.io/badge/Python-1A1B27?style=flat-square&logo=python&logoColor=70A5FD" /> <img src="https://img.shields.io/badge/Textual-1A1B27?style=flat-square&logo=python&logoColor=70A5FD" /> <img src="https://img.shields.io/badge/Claude_Code-1A1B27?style=flat-square&logo=anthropic&logoColor=70A5FD" /> <img src="https://img.shields.io/badge/Obsidian-1A1B27?style=flat-square&logo=obsidian&logoColor=70A5FD" />
+
+`status: em desenvolvimento`
+
+</td>
+<td width="50%" valign="top">
+
+### ⚔️ O Ciclo das Cinzas e do Éter
+RPG de mesa jogado no terminal, em Python puro, com uma lore própria de fantasia sombria. A **primeira versão está completa** e cobre o Estágio 1, A Borda do Vazio.
+
+- Combate por turnos em que o inimigo anuncia a intenção: ataque leve ou pesado, bloquear, esquivar, parry e itens
+- Sanidade como segundo recurso, com o estado de Frenesi Etéreo
+- Chefe Garm, de duas cabeças com padrões de ataque diferentes
+- Todos os números do jogo centralizados num único módulo de dados
+
+<img src="https://img.shields.io/badge/Python-1A1B27?style=flat-square&logo=python&logoColor=70A5FD" /> <img src="https://img.shields.io/badge/Terminal-1A1B27?style=flat-square&logo=gnubash&logoColor=70A5FD" />
+
+`status: v1 concluída`
+
+</td>
+</tr>
+</table>
+
+---
+
 ## ⌘ GitHub Analytics
 
 <div align="center">
