@@ -161,4 +161,4 @@ Aprender com consistência, entender os fundamentos e deixar o código falar por
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:70A5FD,100:1A1B27&section=footer" width="100%" />
+<img src="./assets/footer.svg" width="100%" alt="Obrigado pela visita" />
