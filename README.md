@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Andrade" />
+<img src="./assets/banner.svg" width="100%" alt="Banner" />
 
 <a href="https://github.com/lGabrielDevx?tab=repositories"><img src="https://img.shields.io/github/stars/lGabrielDevx?affiliations=OWNER&style=for-the-badge&label=Stars&color=1A1B27&logo=github&logoColor=70A5FD" /></a>
 <a href="https://github.com/lGabrielDevx?tab=followers"><img src="https://img.shields.io/github/followers/lGabrielDevx?style=for-the-badge&label=Followers&color=1A1B27&logo=github&logoColor=70A5FD" /></a>
