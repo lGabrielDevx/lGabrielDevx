@@ -11,7 +11,7 @@
 <a href="https://github.com/lGabrielDevx?tab=repositories"><img src="https://img.shields.io/github/stars/lGabrielDevx?affiliations=OWNER&style=for-the-badge&label=Stars&color=1A1B27&logo=github&logoColor=70A5FD" /></a>
 <a href="https://github.com/lGabrielDevx?tab=followers"><img src="https://img.shields.io/github/followers/lGabrielDevx?style=for-the-badge&label=Followers&color=1A1B27&logo=github&logoColor=70A5FD" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=70A5FD&center=true&vCenter=true&width=560&lines=%24+whoami+%E2%86%92+lucas;Python+%C2%B7+automa%C3%A7%C3%A3o+%C2%B7+IA;Linux+como+ambiente+de+trabalho+e+estudo;Construindo+a+Jeremiras%2C+minha+assistente+de+IA" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=70A5FD&center=true&vCenter=true&width=560&lines=%24+whoami+%E2%86%92+lucas;Python+%C2%B7+automa%C3%A7%C3%A3o+%C2%B7+IA;Linux+como+ambiente+de+trabalho+e+estudo;Construindo+o+Domingo%27s%2C+meu+assistente+de+IA" alt="Typing SVG" />
 
 <br/>
 
@@ -37,12 +37,12 @@ class Lucas:
     focus      = "Fundamentos sólidos antes de frameworks"
 
     def current_project(self):
-        return "Jeremiras — assistente de IA pessoal"
+        return "Domingo's — assistente de IA pessoal no terminal"
 ```
 
 - 🎯 Estudante de programação com foco em **Python** e desenvolvimento para a web.
 - 🐧 Uso **Linux** como ambiente principal: terminal, scripts e automação fazem parte da rotina.
-- 🤖 Desenvolvo a **Jeremiras**, uma assistente de IA pessoal, explorando integração de modelos de linguagem e automação de tarefas.
+- 🤖 Desenvolvo o **Domingo's**, um assistente de IA pessoal no terminal, explorando integração com modelos de linguagem, memória de longo prazo e automação de tarefas.
 - 📚 Estudando **C++, Lua e Java** para entender o que acontece abaixo das abstrações: memória, tipos e desempenho.
 - 🎮 Interesse em **jogos** como objeto de estudo: lógica, sistemas e design.
 - 🎸 Fora do código: guitarra.
